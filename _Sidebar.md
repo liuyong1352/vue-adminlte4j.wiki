@@ -1,2 +1,2 @@
 1. Home
-2. Quick Starter 
+2. [Quick Starter](https://github.com/liuyong1352/vue-adminlte4j/wiki/Quick-Starter) 
