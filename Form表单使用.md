@@ -8,4 +8,5 @@
 
 3. 模型配置属性说明
 [注解Form](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/Form.java)
-
+,该注解主要起到了全局配置的作用，如果字段没进行配置， 自动从该注解继承
+[注解UIFormItem](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/UIFormItem.java) ,该注解在javabean的field字段上面配置 ， 针对单个字段进行个信息化配置
