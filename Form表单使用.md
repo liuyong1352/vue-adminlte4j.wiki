@@ -1,5 +1,5 @@
 # Form表单使用
-1. 引入标签
+1. 引入标签 ,其中ajax_url提供模型与初始化数据api ， submit_url可选，如果存在此属性， 那么页面将添加提交按钮，并且点击提交会自动进行表单验证， 且把表单数据按post方式异步提交到submit_url
 ```js
 <v-form ajax_url="/test/form/get" submit_url="/test/form/add"></v-form>
 ```
@@ -10,3 +10,4 @@
 [注解Form](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/Form.java)
 ,该注解主要起到了全局配置的作用，如果字段没进行配置， 自动从该注解继承
 [注解UIFormItem](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/UIFormItem.java) ,该注解在javabean的field字段上面配置 ， 针对单个字段进行个信息化配置
+
