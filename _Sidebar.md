@@ -1,2 +1,2 @@
-1. 1
-2. 2
+1. Home
+2. Quick Starter 
