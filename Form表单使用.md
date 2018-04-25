@@ -13,8 +13,11 @@
 public UIModel get(){
     //just for test form
     XModel xModel = XModelStore.findOne() ;
+    //xModel可以为null, 如果有数据将自动填充表单
     return  UIModel.success().formData(xModel , XModel.class) ;
 }
+```
+```
 ```
 3. 模型配置属性说明
 [注解Form](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/Form.java)
