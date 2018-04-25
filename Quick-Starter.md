@@ -12,13 +12,13 @@
 ```
 [2] 添加controller继承ApiAdminController
 
-[3] 添加页面 ， 新建html页面 ， 页面中加入以下代码即可
+[3] 添加页面 ， 新建html页面 ， 页面body标签中加入以下代码即可
 ```
-<script src="/lib/lib.js"></script>
 <body>
 <v-app :data="data">
-    Hello Man!!
+    这里是放你的业务代码的区域
 </v-app>
-</body>
+<script src="/lib/lib.js"></script>
 <script>app.main({})</script>
+</body>
 ```
