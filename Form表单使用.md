@@ -30,4 +30,54 @@ public UIModel add(@RequestBody XModel xModel) throws Exception {
 ,该注解主要起到了全局配置的作用，如果JavaBean字段没进行配置，自动从该注解继承
 
   [注解UIFormItem](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/UIFormItem.java) ,该注解在javabean的field字段上面配置 ， 针对单个字段进行个信息化配置
+```
+@Form(span = 3 ,ignore = false , hidden = false)
+public class XModel {
+
+    /**
+     * Id
+     */
+    @UIFormItem(hidden = true)
+    private int id;
+
+    @UIFormItem(span = 12 , label = "输入框" )
+    @Validate
+    private String inputName ;
+
+    @Validate(type = ValidateType.NUMBER)
+    private int age ;
+
+    @UIFormItem(span = 3 ,label = "姓名")
+    private String name ;
+
+    @Validate(type = ValidateType.EMAIL)
+    @UIFormItem(label = "联系方式")
+    private String contact ;
+
+
+    @com.alibaba.fastjson.annotation.JSONField(format="yyyy-MM-dd hh:mm:ss") //使用fastjson 格式化
+    private Date birthDay ;
+
+    @UIFormItem(type = FormItemType.CHECKBOX)
+    @DictData({@DictEntry("写作") ,@DictEntry("阅读"),@DictEntry("听说")})
+    private String love ;
+
+    @UIFormItem(type = FormItemType.RADIO)
+    @DictData(value = {@DictEntry(code = "1",value ="男") ,@DictEntry(code = "2", value = "女"),@DictEntry(code = "3",value = "中性")})
+    private int gender ;
+
+    @UIFormItem(type = FormItemType.SWITCH  , span = 12)
+    @DictData({@DictEntry("是") ,@DictEntry("否")})
+    private int isAdmin ;
+
+    @UIFormItem(type = FormItemType.SELECT , label = "学历" )
+    @DictData({@DictEntry(value = "小学") ,@DictEntry("初中") ,@DictEntry("高中"),@DictEntry("本科")})
+    private int educatoin;
+
+    @UIFormItem(type = FormItemType.ICON_SELECTOR , span = 12 , label = "选择图标")
+    @Validate
+    private String myIcon ;
+}
+```
+
 
