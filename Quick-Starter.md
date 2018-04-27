@@ -11,7 +11,12 @@
 </dependency>
 ```
 [2] 添加controller继承ApiAdminController
+```
+@Controller
+public class IndexController extends ApiAdminController {
 
+}
+```
 [3] 添加页面 ， 新建html页面 ， 页面body标签中加入以下代码即可
 ```
 <body>
@@ -22,3 +27,4 @@
 <script>app.main({})</script>
 </body>
 ```
+[4] 例如新建html为test.html , 访问http://localhost:8080/test.html 即可
