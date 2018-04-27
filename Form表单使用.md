@@ -18,6 +18,12 @@ public UIModel get(){
 }
 ```
 ```
+@PostMapping("/test/form/add")
+@ResponseBody
+public UIModel add(@RequestBody XModel xModel) throws Exception {
+    XModelStore.add(xModel);
+    return  UIModel.success().setMsg("保存成功") ;
+}
 ```
 3. 模型配置属性说明
 [注解Form](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/main/java/com/vue/adminlte4j/annotation/Form.java)
