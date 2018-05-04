@@ -20,7 +20,7 @@ public class IndexController extends ApiAdminController {
 [3] 添加页面 ， 新建html页面 ， 页面body标签中加入以下代码即可
 ```
 <body>
-<v-app :data="data">
+<v-app>
     这里是放你的业务代码的区域
 </v-app>
 <script src="/lib/lib.js"></script>
