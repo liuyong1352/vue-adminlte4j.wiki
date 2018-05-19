@@ -38,6 +38,9 @@ render:{
 } 
 ```
 
+## table动态添加行
+
+
 ## table组件提供的接口说明 ,以下使用table表示你页面的实例 
 #### 属性说明  
 ref：给表格取个名称，可以通过 this.$refs.(tableName) 或者 this.$root.$ref.(tableName)获取到表格实例， 根据this作用域不一样进行是否需要加$root  
@@ -45,6 +48,10 @@ ref：给表格取个名称，可以通过 this.$refs.(tableName) 或者 this.$r
 ajax_url: 表格数据与模型接口地址 ， 可以js动态设置 table.ajax_url = 'your url' , 一般设置后可以配合table.refresh()进行刷新  
   
 #### 方法说明  
-table_data: 方法签名 table_data(data) ; data需要为一个TableBuilder构造出来的模型数据   
+table_data: 方法签名 table_data(data) ; data需要为一个TableBuilder构造出来的模型数据  
+  
+add_row: 动态添加行, add_row(init_data) , init_data为初始化数据，当然也可以不传 ， 基本调用方法 
+  this.$refs.table2.add_row({name:"来电内容" , love:1})  
+ 
 
 
