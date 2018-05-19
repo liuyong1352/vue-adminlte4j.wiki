@@ -20,7 +20,7 @@
   
 ## table组件自定义列展示
 
-### 1. 增加属性render 函数
+### 1. 增加属性render
 ```
 <v-table ajax_url="/xmodel/list" :render="render"></v-table>
 ```
