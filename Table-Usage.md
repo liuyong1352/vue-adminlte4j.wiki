@@ -17,6 +17,27 @@
         return  UIModel.success().tableData(builder.build());
     }
 ```
+  
+## table组件自定义列展示
+
+### 1. 增加属性render 函数
+```
+<v-table ajax_url="/xmodel/list" :render="render"></v-table>
+```
+### 2. render返回格式如下 {key ： function(row){} , key1 :function(row){}}
+  
+例如我需要自定义展示myIcon列 ，以及列由两个列联合决定， 可以如下写 ，render放在data :{...} 属性中
+```
+render:{
+    myIcon: function(row , $table) {
+         return '<i class="' + row.myIcon + '"></i>'
+    } ,
+    casCol: function(row, $table) {
+         return (row.isDaoDian? '到店'：" " ) + (row.idDaoJia?'到家' ： '')
+    }
+} 
+```
+
 ## table组件提供的接口说明 ,以下使用table表示你页面的实例 
 #### 属性说明  
 ref：给表格取个名称，可以通过 this.$refs.(tableName) 或者 this.$root.$ref.(tableName)获取到表格实例， 根据this作用域不一样进行是否需要加$root  
