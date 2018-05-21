@@ -48,10 +48,17 @@ ref：给表格取个名称，可以通过 this.$refs.(tableName) 或者 this.$r
 ajax_url: 表格数据与模型接口地址 ， 可以js动态设置 table.ajax_url = 'your url' , 一般设置后可以配合table.refresh()进行刷新  
   
 #### 方法说明  
-table_data: 方法签名 table_data(data) ; data需要为一个TableBuilder构造出来的模型数据  
+table_data: 方法签名 function(data) ; data需要为一个TableBuilder构造出来的模型数据  
   
-add_row: 动态添加行, add_row(init_data) , init_data为初始化数据，当然也可以不传 ， 基本调用方法 
-  this.$refs.table2.add_row({name:"来电内容" , love:1})  
+add_row: 动态添加行, function(init_data) , init_data为初始化数据，当然也可以不传 ， 基本调用方法 
+  this.$refs.table2.add_row({name:"来电内容" , love:1}) 
+delete_row: 删除列操作 ，function(row_number) , 需要删除的行号  
+edit_row： function(row_number) , 使得指定的列变成可编辑  
+get_value: function() ,获取表格的数据列表  
+
+#### 事件  
+  
+on-row-selected：行选中事件 , 可在v-table标签中绑定选中事件 ,使用@on-row-selected="你的处理函数" ，处理方法声明function(index,row )， index为行号， row为该行的数据
  
 
 
