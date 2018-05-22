@@ -38,6 +38,8 @@ render:{
 } 
 ```
 
+### 3. 控制具体列可编辑 ， 增加edit_filter函数， edit_filter:function(key ,row) , key为列的键，row为整行值
+
 ## table动态添加行
 
 
