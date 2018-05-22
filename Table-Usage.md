@@ -38,7 +38,24 @@ render:{
 } 
 ```
 
-### 3. 控制具体列可编辑 ， 增加edit_filter函数， edit_filter:function(key ,row) , key为列的键，row为整行值
+### 3. 控制具体列可编辑  
+
+首先给table绑定edit_filter属性   
+```
+<v-table ajax_url="/xmodel/list" :edit_filter="edit_filter"></v-table>
+```  
+
+methods中增加edit_filter函数， edit_filter:function(key ,row) , key为列的键，row为整行值 , 例如一下控制 key="lang"这列不可编辑  `
+```
+edit_filter:function (key , row) {
+    if(key == "lang")
+        return false
+    return true
+}
+
+
+
+```
 
 ## table动态添加行
 
