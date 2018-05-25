@@ -67,7 +67,7 @@ ref：给表格取个名称，可以通过 this.$refs.(tableName) 或者 this.$r
 ajax_url: 表格数据与模型接口地址 ， 可以js动态设置 table.ajax_url = 'your url' , 一般设置后可以配合table.refresh()进行刷新  
   
 #### 方法说明  
-table_data: 方法签名 function(data) ; data需要为一个TableBuilder构造出来的模型数据  
+table_data: 方法签名 function(data) ; data需要为一个TableBuilder构造出来的模型数据 , 如果是使用UIModel为返回
   
 add_row: 动态添加行, function(init_data) , init_data为初始化数据，当然也可以不传 ， 基本调用方法 
   this.$refs.table2.add_row({name:"来电内容" , love:1}) 
