@@ -80,4 +80,10 @@ public class XModel {
 }
 ```
 
+### Form属性说明
+ajax_url: 模型数据请求地址  ， 如果未配置lazy_init， 组件挂载好，会请求该地址数据进行组件渲染  
+
+### Form方法说明  
+refresh ： function(params)  , params为json格式， 刷新表单， 使用传入的参数
+
 
