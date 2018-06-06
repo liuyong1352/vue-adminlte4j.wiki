@@ -85,6 +85,6 @@ ajax_url: 模型数据请求地址  ， 如果未配置lazy_init， 组件挂载
 
 ### Form方法说明  
 refresh ： function(params)  , params为json格式， 刷新表单， 使用传入的参数
-submit_before: function(url , formData) 该方法为提交前拦截方法， 如果返回值为假，提交逻辑会被终止，如果为真，继续提交  
+submit_before: function(url , formData) 该方法为提交前拦截方法， 如果返回值为假，提交逻辑会被终止，如果为真，继续提交    
 submit_after: function(data) 该方法为提交完成拦截方法 ，data为返回的数据 ，如果返回值为假，提交完成默认逻辑不会继续执行，如果为真，继续执行默认逻辑
 
