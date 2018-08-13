@@ -19,13 +19,15 @@ public class IndexController extends ApiAdminController {
 ```
 [3] 添加页面 ， 新建html页面 ， 页面body标签中加入以下代码即可
 ```
-<body>
-<v-app>
-    这里是放你的业务代码的区域
-</v-app>
-<script src="/lib/lib.js"></script>
-<script>app.main({})</script>
-</body>
+<v-box title="下单测试">
+    just for test!
+</v-box>
+<script>
+        new Vue({
+            el:"#app" ,
+            data :{ }
+        })
+</script>
 ```
 [4] 例如新建html为test.html , 访问http://localhost:8080/test.html 即可
 
