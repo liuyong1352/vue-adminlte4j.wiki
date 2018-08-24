@@ -11,5 +11,9 @@ items : [
    {code:'1' ,  label:'男' },
    {code:'2' ,   label:'女'},
    {code:'3' ,    label:'中性'}
-] ,
+] 
+```
+### 给checkbox添加默认值  
+```js
+<v-checkbox value='1' :items="items" ref="input_check_box"></v-checkbox>
 ```
