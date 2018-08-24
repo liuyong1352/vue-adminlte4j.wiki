@@ -15,5 +15,8 @@ items : [
 ```
 ### 给checkbox添加默认值  
 ```js
+//方法 1
 <v-checkbox value='1' :items="items" ref="input_check_box"></v-checkbox>
+//方法 2 data 中个cval 绑定初始化值
+<v-checkbox v-model='cval' :items="items" ref="input_check_box"></v-checkbox>
 ```
