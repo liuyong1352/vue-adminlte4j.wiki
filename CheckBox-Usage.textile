@@ -8,8 +8,8 @@ items为字典数组 ，如下格式：
 
 ```js
 items : [
-   {code:'1' ,  label:'男' ,checked:false},
-   {code:'2' ,   label:'女',checked:false},
-   {code:'3' ,    label:'中性',checked:false}
+   {code:'1' ,  label:'男' },
+   {code:'2' ,   label:'女'},
+   {code:'3' ,    label:'中性'}
 ] ,
 ```
