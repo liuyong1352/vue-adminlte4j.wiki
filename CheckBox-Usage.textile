@@ -1,0 +1,15 @@
+```js
+<v-form-item label="复选框">
+     <v-checkbox :items="items" ref="input_check_box"></v-checkbox>          
+</v-form-item>
+```
+
+items为字典数组 ，如下格式：   
+
+```js
+items : [
+   {code:'1' ,  label:'男' ,checked:false},
+   {code:'2' ,   label:'女',checked:false},
+   {code:'3' ,    label:'中性',checked:false}
+] ,
+```
