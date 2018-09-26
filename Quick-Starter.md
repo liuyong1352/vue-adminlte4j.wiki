@@ -11,14 +11,14 @@
 </dependency>
 ```
 [2] 添加controller继承ApiAdminController
-```
+```java
 @Controller
 public class IndexController extends ApiAdminController {
 
 }
 ```
 [3] 添加页面 ， 新建html页面 ， 页面body标签中加入以下代码即可
-```
+```html
 <v-box title="下单测试">
     just for test!
 </v-box>
