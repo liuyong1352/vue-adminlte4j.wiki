@@ -1,6 +1,6 @@
 # Quick Starter
 
-###使用 , 熟悉如何使用vue ，简单的能现学现用即可 
+### 使用 , 熟悉如何使用vue ，简单的能现学现用即可 
 
 [1] 引入webjar , Maven配置
 ```java
