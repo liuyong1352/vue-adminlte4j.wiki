@@ -31,4 +31,4 @@ public class IndexController extends ApiAdminController {
 ```
 [4] 例如新建html为test.html , 访问http://localhost:8080/test.html 即可
 
-NOTE:如果你的应用不是springboot通过main方法运行， 例如使用tomcat容器运行， 可在启动加入可选参数 -Dadmin.src.dir=D:\git_wks\jd.customize\customize-man ，把"D:\git_wks\jd.customize\customize-man"改成你自己的module路径， 这样框架就可以找到你的源码路径，配置好的菜单，默认放到resources下面
+NOTE:如果你的应用不是springboot通过main方法运行， 例如使用tomcat容器运行， 可在启动加入可选参数 `-Dadmin.src.dir=D:\git_wks\jd.customize\customize-man` ，把`"D:\git_wks\jd.customize\customize-man"`改成你自己的module路径， 这样框架就可以找到你的源码路径，配置好的菜单，默认放到resources下面
