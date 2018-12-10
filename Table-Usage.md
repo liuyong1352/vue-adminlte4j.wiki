@@ -1,11 +1,13 @@
 # Table Usage
 [示例可以参考这](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/test/resources/static/example/v_table.html)具体步骤如下：
 1. 使用v-table标签 
-```
+```html
 <v-table ajax_url="/xmodel/list"></v-table>
 ```
 2. 提供表格需要的数据与模型 ，接口对应的地址为ajax_url所配置的地址， [具体实现点这](https://github.com/liuyong1352/vue-adminlte4j/blob/master/src/test/java/api/data/controller/TableController.java)
-```
+
+
+```java
     @GetMapping("/xmodel/list")
     @ResponseBody
     UIModel query_table_data(XModelQuery xModelQuery) throws Exception {
@@ -46,7 +48,7 @@ render:{
 ```  
 
 methods中增加edit_filter函数， edit_filter:function(key ,row) , key为列的键，row为整行值 , 例如一下控制 key="lang"这列不可编辑  `
-```
+```js
 edit_filter:function (key , row) {
     if(key == "lang")
         return false
@@ -74,6 +76,9 @@ add_row: 动态添加行, function(init_data) , init_data为初始化数据，�
 delete_row: 删除列操作 ，function(row_number) , 需要删除的行号  
 edit_row： function(row_number) , 使得指定的列变成可编辑  
 get_value: function() ,获取表格的数据列表  
+fetchData(): 动态刷新table数据  如：` vm.$refs.orderListConfigTable.fetchData();` orderListConfigTable 为table的ref名
+     
+              
 
 #### 事件  
   
